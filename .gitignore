@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Training artefacts / downloaded data
+Florence-2-full-finetune/
+sageofai-lora-kvasir-trained/
+kvasir-vqa/
+diffusers/
+logs/
+wandb/
+checkpoint-*/
+*.safetensors
+*.bin
+*.ckpt
+predictions_*.json
+
+.env
+.DS_Store
